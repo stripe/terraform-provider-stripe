@@ -11,6 +11,8 @@ payouts, transfers, and token creation.
 
 Published releases: <https://registry.terraform.io/providers/stripe/stripe/latest>
 
+Release notes: <https://github.com/stripe/terraform-provider-stripe/releases>
+
 ## Install
 
 ```hcl
@@ -18,7 +20,7 @@ terraform {
   required_providers {
     stripe = {
       source  = "stripe/stripe"
-      version = "= 0.2.2"
+      version = "= 0.4.0"
     }
   }
 }
@@ -42,7 +44,7 @@ terraform {
   required_providers {
     stripe = {
       source  = "stripe/stripe"
-      version = "= 0.3.0-beta1"
+      version = "= 0.4.0"
     }
   }
 }
