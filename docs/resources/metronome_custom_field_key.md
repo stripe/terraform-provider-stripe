@@ -6,6 +6,8 @@ description: |-
   A Metronome custom field key. Import as entity/key. Destroy disables the key; existing values are not deleted.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_custom_field_key (Resource)
 
 A Metronome custom field key. Import as entity/key. Destroy disables the key; existing values are not deleted.

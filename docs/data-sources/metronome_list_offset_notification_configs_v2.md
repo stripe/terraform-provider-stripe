@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listOffsetNotificationConfigs-v2 (POST /v2/notifications/offset/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_offset_notification_configs_v2 (Data Source)
 
 Metronome OpenAPI operation listOffsetNotificationConfigs-v2 (POST /v2/notifications/offset/list). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   Metronome package. Prefer the typed package attribute, generated from CreatePackagePayload in the pinned OpenAPI spec. request and request_json remain for compatibility and API escape hatches. Destroy archives the package.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_package (Resource)
 
 Metronome package. Prefer the typed package attribute, generated from CreatePackagePayload in the pinned OpenAPI spec. request and request_json remain for compatibility and API escape hatches. Destroy archives the package.

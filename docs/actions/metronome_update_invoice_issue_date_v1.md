@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation updateInvoiceIssueDate-v1 (POST /v1/contracts/updateInvoiceIssueDate). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_update_invoice_issue_date_v1 (Action)
 
 Invoke Metronome OpenAPI operation updateInvoiceIssueDate-v1 (POST /v1/contracts/updateInvoiceIssueDate). This action runs only when Terraform invokes it; it does not manage a durable object.

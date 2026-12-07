@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation resetCustomerAlerts-v1 (POST /v1/customer-alerts/reset). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_reset_customer_alerts_v1 (Action)
 
 Invoke Metronome OpenAPI operation resetCustomerAlerts-v1 (POST /v1/customer-alerts/reset). This action runs only when Terraform invokes it; it does not manage a durable object.

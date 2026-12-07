@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listRateCards-v1 (POST /v1/contract-pricing/rate-cards/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_rate_cards_v1 (Data Source)
 
 Metronome OpenAPI operation listRateCards-v1 (POST /v1/contract-pricing/rate-cards/list). Request and response use the API's JSON field names.

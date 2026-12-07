@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getNotificationConfig-v2 (POST /v2/notifications/get). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_notification_config_v2 (Data Source)
 
 Metronome OpenAPI operation getNotificationConfig-v2 (POST /v2/notifications/get). Request and response use the API's JSON field names.

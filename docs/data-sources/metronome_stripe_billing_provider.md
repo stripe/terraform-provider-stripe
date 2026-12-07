@@ -6,6 +6,8 @@ description: |-
   Checks that exactly one direct Stripe billing integration exists in the Metronome account.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_stripe_billing_provider (Data Source)
 
 Checks that exactly one direct Stripe billing integration exists in the Metronome account.

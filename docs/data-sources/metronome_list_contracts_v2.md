@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listContracts-v2 (POST /v2/contracts/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_contracts_v2 (Data Source)
 
 Metronome OpenAPI operation listContracts-v2 (POST /v2/contracts/list). Request and response use the API's JSON field names.

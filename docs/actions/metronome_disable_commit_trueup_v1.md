@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation disableCommitTrueup-v1 (POST /v1/contracts/commits/disableTrueup). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_disable_commit_trueup_v1 (Action)
 
 Invoke Metronome OpenAPI operation disableCommitTrueup-v1 (POST /v1/contracts/commits/disableTrueup). This action runs only when Terraform invokes it; it does not manage a durable object.

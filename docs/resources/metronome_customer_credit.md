@@ -6,6 +6,8 @@ description: |-
   A customer-scoped Metronome credit. Import as customer_id/credit_id. Destroy archives remaining balance.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_customer_credit (Resource)
 
 A customer-scoped Metronome credit. Import as customer_id/credit_id. Destroy archives remaining balance.

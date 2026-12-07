@@ -6,6 +6,8 @@ description: |-
   COUNT or SUM billable metric filtered to one event type. Destroy archives the metric.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_billable_metric (Resource)
 
 COUNT or SUM billable metric filtered to one event type. Destroy archives the metric.

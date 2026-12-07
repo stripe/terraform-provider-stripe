@@ -6,6 +6,8 @@ description: |-
   A USAGE, FIXED, SUBSCRIPTION, or COMPOSITE Metronome product. Destroy archives the product.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_product (Resource)
 
 A USAGE, FIXED, SUBSCRIPTION, or COMPOSITE Metronome product. Destroy archives the product.

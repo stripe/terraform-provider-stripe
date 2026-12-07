@@ -6,6 +6,8 @@ description: |-
   A customer-scoped Metronome alert created by this resource. Import is unavailable because the alert GET response does not identify whether an alert is customer-scoped or account-wide. Destroy archives it. Advanced filters remain available through the generated create-alert action.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_customer_alert (Resource)
 
 A customer-scoped Metronome alert created by this resource. Import is unavailable because the alert GET response does not identify whether an alert is customer-scoped or account-wide. Destroy archives it. Advanced filters remain available through the generated create-alert action.

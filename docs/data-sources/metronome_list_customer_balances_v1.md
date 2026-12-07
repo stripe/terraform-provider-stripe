@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listCustomerBalances-v1 (POST /v1/contracts/customerBalances/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_customer_balances_v1 (Data Source)
 
 Metronome OpenAPI operation listCustomerBalances-v1 (POST /v1/contracts/customerBalances/list). Request and response use the API's JSON field names.

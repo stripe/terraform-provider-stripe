@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getSubscriptionSeatsHistory-v1 (POST /v1/contracts/getSubscriptionSeatsHistory). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_subscription_seats_history_v1 (Data Source)
 
 Metronome OpenAPI operation getSubscriptionSeatsHistory-v1 (POST /v1/contracts/getSubscriptionSeatsHistory). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getAuditLogs-v1 (GET /v1/auditLogs). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_audit_logs_v1 (Data Source)
 
 Metronome OpenAPI operation getAuditLogs-v1 (GET /v1/auditLogs). Request and response use the API's JSON field names.

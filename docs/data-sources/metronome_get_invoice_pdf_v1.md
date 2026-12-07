@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getInvoicePdf-v1 (GET /v1/customers/{customer_id}/invoices/{invoice_id}/pdf). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_invoice_pdf_v1 (Data Source)
 
 Metronome OpenAPI operation getInvoicePdf-v1 (GET /v1/customers/{customer_id}/invoices/{invoice_id}/pdf). Request and response use the API's JSON field names.

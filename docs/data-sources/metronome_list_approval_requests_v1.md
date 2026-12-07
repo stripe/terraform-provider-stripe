@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listApprovalRequests-v1 (GET /v1/approval_requests). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_approval_requests_v1 (Data Source)
 
 Metronome OpenAPI operation listApprovalRequests-v1 (GET /v1/approval_requests). Request and response use the API's JSON field names.

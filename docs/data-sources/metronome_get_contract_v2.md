@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getContract-v2 (POST /v2/contracts/get). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_contract_v2 (Data Source)
 
 Metronome OpenAPI operation getContract-v2 (POST /v2/contracts/get). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation searchEvents-v1 (POST /v1/events/search). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_search_events_v1 (Data Source)
 
 Metronome OpenAPI operation searchEvents-v1 (POST /v1/events/search). Request and response use the API's JSON field names.

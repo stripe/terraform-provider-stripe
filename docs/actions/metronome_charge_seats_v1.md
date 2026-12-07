@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation chargeSeats-v1 (POST /v1/customers/{customer_id}/invoices/invoice_seats). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_charge_seats_v1 (Action)
 
 Invoke Metronome OpenAPI operation chargeSeats-v1 (POST /v1/customers/{customer_id}/invoices/invoice_seats). This action runs only when Terraform invokes it; it does not manage a durable object.

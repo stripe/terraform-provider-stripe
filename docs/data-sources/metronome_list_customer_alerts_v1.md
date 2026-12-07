@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listCustomerAlerts-v1 (POST /v1/customer-alerts/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_customer_alerts_v1 (Data Source)
 
 Metronome OpenAPI operation listCustomerAlerts-v1 (POST /v1/customer-alerts/list). Request and response use the API's JSON field names.

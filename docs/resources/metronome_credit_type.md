@@ -6,6 +6,8 @@ description: |-
   A custom Metronome credit type. Import by ID. Destroy archives it; built-in currency credit types cannot be archived by this resource.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_credit_type (Resource)
 
 A custom Metronome credit type. Import by ID. Destroy archives it; built-in currency credit types cannot be archived by this resource.

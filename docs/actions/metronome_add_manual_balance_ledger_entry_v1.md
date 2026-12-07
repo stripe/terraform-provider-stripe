@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation addManualBalanceLedgerEntry-v1 (POST /v1/contracts/addManualBalanceLedgerEntry). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_add_manual_balance_ledger_entry_v1 (Action)
 
 Invoke Metronome OpenAPI operation addManualBalanceLedgerEntry-v1 (POST /v1/contracts/addManualBalanceLedgerEntry). This action runs only when Terraform invokes it; it does not manage a durable object.

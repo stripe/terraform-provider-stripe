@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getWebhookDelivery-v1 (GET /v1/webhooks/{webhook_id}/triggered_notifications/{triggered_notification_id}). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_webhook_delivery_v1 (Data Source)
 
 Metronome OpenAPI operation getWebhookDelivery-v1 (GET /v1/webhooks/{webhook_id}/triggered_notifications/{triggered_notification_id}). Request and response use the API's JSON field names.

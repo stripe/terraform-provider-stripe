@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation archiveCustomerBillingProviderConfigurations-v1 (POST /v1/archiveCustomerBillingProviderConfigurations). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_archive_customer_billing_provider_configurations_v1 (Action)
 
 Invoke Metronome OpenAPI operation archiveCustomerBillingProviderConfigurations-v1 (POST /v1/archiveCustomerBillingProviderConfigurations). This action runs only when Terraform invokes it; it does not manage a durable object.

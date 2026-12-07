@@ -6,6 +6,8 @@ description: |-
   A Metronome customer and its usage ingest aliases. Customer archival can archive contracts and void invoices; deletion protection is enabled by default.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_customer (Resource)
 
 A Metronome customer and its usage ingest aliases. Customer archival can archive contracts and void invoices; deletion protection is enabled by default.

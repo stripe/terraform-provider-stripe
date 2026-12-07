@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getUsageBatch-v1 (POST /v1/usage). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_usage_batch_v1 (Data Source)
 
 Metronome OpenAPI operation getUsageBatch-v1 (POST /v1/usage). Request and response use the API's JSON field names.

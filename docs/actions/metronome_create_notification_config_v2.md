@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation createNotificationConfig-v2 (POST /v2/notifications/create). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_create_notification_config_v2 (Action)
 
 Invoke Metronome OpenAPI operation createNotificationConfig-v2 (POST /v2/notifications/create). This action runs only when Terraform invokes it; it does not manage a durable object.

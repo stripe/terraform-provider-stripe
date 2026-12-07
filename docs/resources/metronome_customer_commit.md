@@ -6,6 +6,8 @@ description: |-
   A customer-scoped Metronome commit. Import as customer_id/commit_id. Destroy archives remaining balance.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_customer_commit (Resource)
 
 A customer-scoped Metronome commit. Import as customer_id/commit_id. Destroy archives remaining balance.

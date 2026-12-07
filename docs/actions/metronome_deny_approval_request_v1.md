@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation denyApprovalRequest-v1 (POST /v1/approval_requests/{id}/deny). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_deny_approval_request_v1 (Action)
 
 Invoke Metronome OpenAPI operation denyApprovalRequest-v1 (POST /v1/approval_requests/{id}/deny). This action runs only when Terraform invokes it; it does not manage a durable object.

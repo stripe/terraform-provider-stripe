@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation updateCustomerNamedSchedule-v1 (POST /v1/customers/updateNamedSchedule). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_update_customer_named_schedule_v1 (Action)
 
 Invoke Metronome OpenAPI operation updateCustomerNamedSchedule-v1 (POST /v1/customers/updateNamedSchedule). This action runs only when Terraform invokes it; it does not manage a durable object.

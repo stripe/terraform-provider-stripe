@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation updateCommitEndDate-v1 (POST /v1/contracts/customerCommits/updateEndDate). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_update_commit_end_date_v1 (Action)
 
 Invoke Metronome OpenAPI operation updateCommitEndDate-v1 (POST /v1/contracts/customerCommits/updateEndDate). This action runs only when Terraform invokes it; it does not manage a durable object.

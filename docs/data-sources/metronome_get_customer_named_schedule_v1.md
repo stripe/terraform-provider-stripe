@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getCustomerNamedSchedule-v1 (POST /v1/customers/getNamedSchedule). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_customer_named_schedule_v1 (Data Source)
 
 Metronome OpenAPI operation getCustomerNamedSchedule-v1 (POST /v1/customers/getNamedSchedule). Request and response use the API's JSON field names.

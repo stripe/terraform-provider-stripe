@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation archiveBillableMetric-v1 (POST /v1/billable-metrics/archive). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_archive_billable_metric_v1 (Action)
 
 Invoke Metronome OpenAPI operation archiveBillableMetric-v1 (POST /v1/billable-metrics/archive). This action runs only when Terraform invokes it; it does not manage a durable object.

@@ -6,6 +6,8 @@ description: |-
   An offset lifecycle notification configuration. Import by ID. Destroy archives it.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_offset_notification (Resource)
 
 An offset lifecycle notification configuration. Import by ID. Destroy archives it.

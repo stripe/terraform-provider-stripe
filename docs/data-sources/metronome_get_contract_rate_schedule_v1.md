@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getContractRateSchedule-v1 (POST /v1/contracts/getContractRateSchedule). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_contract_rate_schedule_v1 (Data Source)
 
 Metronome OpenAPI operation getContractRateSchedule-v1 (POST /v1/contracts/getContractRateSchedule). Request and response use the API's JSON field names.

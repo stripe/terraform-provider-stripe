@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getBillableMetric-v1 (GET /v1/billable-metrics/{billable_metric_id}). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_billable_metric_v1 (Data Source)
 
 Metronome OpenAPI operation getBillableMetric-v1 (GET /v1/billable-metrics/{billable_metric_id}). Request and response use the API's JSON field names.

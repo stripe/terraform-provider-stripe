@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listCreditTypes-v1 (GET /v1/credit-types/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_credit_types_v1 (Data Source)
 
 Metronome OpenAPI operation listCreditTypes-v1 (GET /v1/credit-types/list). Request and response use the API's JSON field names.

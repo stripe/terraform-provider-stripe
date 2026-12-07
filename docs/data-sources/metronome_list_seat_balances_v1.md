@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listSeatBalances-v1 (POST /v1/contracts/seatBalances/list). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_seat_balances_v1 (Data Source)
 
 Metronome OpenAPI operation listSeatBalances-v1 (POST /v1/contracts/seatBalances/list). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   All billable metrics in the Metronome account.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_billable_metrics (Data Source)
 
 All billable metrics in the Metronome account.

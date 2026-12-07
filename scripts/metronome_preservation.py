@@ -73,7 +73,7 @@ ADDITION_DIRECTORIES = (
     "internal/acctest/testdata/metronome/",
 )
 ADDITION_FILES = {
-    ".github/workflows/metronome-terraform.yml", ".metronome-generated-assets.json",
+    ".github/workflows/metronome-terraform.yml",
     "LICENSE.metronome",
     "docs/guides/metronome.md",
     "scripts/metronome_preservation.py",

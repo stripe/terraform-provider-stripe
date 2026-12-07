@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getSubscriptionStatus-v1 (POST /v1/subscriptions/getStatus). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_subscription_status_v1 (Data Source)
 
 Metronome OpenAPI operation getSubscriptionStatus-v1 (POST /v1/subscriptions/getStatus). Request and response use the API's JSON field names.

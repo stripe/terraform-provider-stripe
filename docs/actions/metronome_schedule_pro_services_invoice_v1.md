@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation scheduleProServicesInvoice-v1 (POST /v1/contracts/scheduleProServicesInvoice). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_schedule_pro_services_invoice_v1 (Action)
 
 Invoke Metronome OpenAPI operation scheduleProServicesInvoice-v1 (POST /v1/contracts/scheduleProServicesInvoice). This action runs only when Terraform invokes it; it does not manage a durable object.

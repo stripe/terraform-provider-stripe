@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listCustomers-v1 (GET /v1/customers). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_customers_v1 (Data Source)
 
 Metronome OpenAPI operation listCustomers-v1 (GET /v1/customers). Request and response use the API's JSON field names.

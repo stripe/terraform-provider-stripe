@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listSpendBreakdownInvoices-v1 (POST /v1/customers/{customer_id}/invoices/spend-breakdowns). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_spend_breakdown_invoices_v1 (Data Source)
 
 Metronome OpenAPI operation listSpendBreakdownInvoices-v1 (POST /v1/customers/{customer_id}/invoices/spend-breakdowns). Request and response use the API's JSON field names.

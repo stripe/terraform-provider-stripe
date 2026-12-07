@@ -6,6 +6,8 @@ description: |-
   A customer contract provisioned from a package or created directly against a rate card. Destroy archives the contract and can cancel draft invoices or expire balances. Import as customer_id/contract_id.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_contract (Resource)
 
 A customer contract provisioned from a package or created directly against a rate card. Destroy archives the contract and can cancel draft invoices or expire balances. Import as customer_id/contract_id.

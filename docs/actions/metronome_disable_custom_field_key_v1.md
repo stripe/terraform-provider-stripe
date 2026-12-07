@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation disableCustomFieldKey-v1 (POST /v1/customFields/removeKey). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_disable_custom_field_key_v1 (Action)
 
 Invoke Metronome OpenAPI operation disableCustomFieldKey-v1 (POST /v1/customFields/removeKey). This action runs only when Terraform invokes it; it does not manage a durable object.

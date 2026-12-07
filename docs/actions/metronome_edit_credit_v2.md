@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation editCredit-v2 (POST /v2/contracts/credits/edit). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_edit_credit_v2 (Action)
 
 Invoke Metronome OpenAPI operation editCredit-v2 (POST /v2/contracts/credits/edit). This action runs only when Terraform invokes it; it does not manage a durable object.

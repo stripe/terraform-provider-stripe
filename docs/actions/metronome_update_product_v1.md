@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation updateProduct-v1 (POST /v1/contract-pricing/products/update). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_update_product_v1 (Action)
 
 Invoke Metronome OpenAPI operation updateProduct-v1 (POST /v1/contract-pricing/products/update). This action runs only when Terraform invokes it; it does not manage a durable object.

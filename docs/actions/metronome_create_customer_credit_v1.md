@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation createCustomerCredit-v1 (POST /v1/contracts/customerCredits/create). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_create_customer_credit_v1 (Action)
 
 Invoke Metronome OpenAPI operation createCustomerCredit-v1 (POST /v1/contracts/customerCredits/create). This action runs only when Terraform invokes it; it does not manage a durable object.

@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getServices-v1 (GET /v1/services). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_services_v1 (Data Source)
 
 Metronome OpenAPI operation getServices-v1 (GET /v1/services). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   A Metronome rate card with optional explicit rates or one entitled FLAT rate. External add_rate actions are appropriate when rates are unmanaged or outside the managed product/start/frequency entries. Changes to managed rates can require card replacement. Destroy archives the card.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_rate_card (Resource)
 
 A Metronome rate card with optional explicit rates or one entitled FLAT rate. External add_rate actions are appropriate when rates are unmanaged or outside the managed product/start/frequency entries. Changes to managed rates can require card replacement. Destroy archives the card.

@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listContractsNamedSchedules-v1 (POST /v1/contracts/listNamedSchedules). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_contracts_named_schedules_v1 (Data Source)
 
 Metronome OpenAPI operation listContractsNamedSchedules-v1 (POST /v1/contracts/listNamedSchedules). Request and response use the API's JSON field names.

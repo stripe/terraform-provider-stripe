@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getPackage-v1 (POST /v1/packages/get). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_package_v1 (Data Source)
 
 Metronome OpenAPI operation getPackage-v1 (POST /v1/packages/get). Request and response use the API's JSON field names.

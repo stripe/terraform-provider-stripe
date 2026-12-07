@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation createBillableMetricV1-v1 (POST /v1/billable-metrics/create). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_create_billable_metric_v1_v1 (Action)
 
 Invoke Metronome OpenAPI operation createBillableMetricV1-v1 (POST /v1/billable-metrics/create). This action runs only when Terraform invokes it; it does not manage a durable object.

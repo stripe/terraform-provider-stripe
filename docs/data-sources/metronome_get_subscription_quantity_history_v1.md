@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getSubscriptionQuantityHistory-v1 (POST /v1/contracts/getSubscriptionQuantityHistory). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_subscription_quantity_history_v1 (Data Source)
 
 Metronome OpenAPI operation getSubscriptionQuantityHistory-v1 (POST /v1/contracts/getSubscriptionQuantityHistory). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation getRateCardNamedSchedule-v1 (POST /v1/contract-pricing/rate-cards/getNamedSchedule). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_get_rate_card_named_schedule_v1 (Data Source)
 
 Metronome OpenAPI operation getRateCardNamedSchedule-v1 (POST /v1/contract-pricing/rate-cards/getNamedSchedule). Request and response use the API's JSON field names.

@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation createPackage-v1 (POST /v1/packages/create). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_create_package_v1 (Action)
 
 Invoke Metronome OpenAPI operation createPackage-v1 (POST /v1/packages/create). This action runs only when Terraform invokes it; it does not manage a durable object.

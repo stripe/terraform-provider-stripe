@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation addCustomFieldKey-v1 (POST /v1/customFields/addKey). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_add_custom_field_key_v1 (Action)
 
 Invoke Metronome OpenAPI operation addCustomFieldKey-v1 (POST /v1/customFields/addKey). This action runs only when Terraform invokes it; it does not manage a durable object.

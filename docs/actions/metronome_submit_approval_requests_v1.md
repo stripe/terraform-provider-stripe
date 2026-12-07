@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation submitApprovalRequests-v1 (POST /v1/approval_requests). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_submit_approval_requests_v1 (Action)
 
 Invoke Metronome OpenAPI operation submitApprovalRequests-v1 (POST /v1/approval_requests). This action runs only when Terraform invokes it; it does not manage a durable object.

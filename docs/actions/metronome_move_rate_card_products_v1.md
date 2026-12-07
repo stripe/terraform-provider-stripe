@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation moveRateCardProducts-v1 (POST /v1/contract-pricing/rate-cards/moveRateCardProducts). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_move_rate_card_products_v1 (Action)
 
 Invoke Metronome OpenAPI operation moveRateCardProducts-v1 (POST /v1/contract-pricing/rate-cards/moveRateCardProducts). This action runs only when Terraform invokes it; it does not manage a durable object.

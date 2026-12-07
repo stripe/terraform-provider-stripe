@@ -6,6 +6,8 @@ description: |-
   Invoke Metronome OpenAPI operation updateBillableMetric-v1 (PUT /v1/billable-metrics/{billable_metric_id}). This action runs only when Terraform invokes it; it does not manage a durable object.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_update_billable_metric_v1 (Action)
 
 Invoke Metronome OpenAPI operation updateBillableMetric-v1 (PUT /v1/billable-metrics/{billable_metric_id}). This action runs only when Terraform invokes it; it does not manage a durable object.

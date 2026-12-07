@@ -6,6 +6,8 @@ description: |-
   Metronome OpenAPI operation listCustomFieldKeys-v1 (POST /v1/customFields/listKeys). Request and response use the API's JSON field names.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_list_custom_field_keys_v1 (Data Source)
 
 Metronome OpenAPI operation listCustomFieldKeys-v1 (POST /v1/customFields/listKeys). Request and response use the API's JSON field names.

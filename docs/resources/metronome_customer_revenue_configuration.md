@@ -6,6 +6,8 @@ description: |-
   A customer-scoped revenue provider configuration. Import as customer_id/configuration_id. Destroy archives only this configuration.
 ---
 
+<!-- File generated from our OpenAPI spec -->
+
 # stripe_metronome_customer_revenue_configuration (Resource)
 
 A customer-scoped revenue provider configuration. Import as customer_id/configuration_id. Destroy archives only this configuration.
